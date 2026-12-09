@@ -1,5 +1,6 @@
 import './App.css';
+import { PersonScore } from './PersonScore';
 function App() {
-    return <div></div>;
+    return <PersonScore />;
 }
 export default App;
